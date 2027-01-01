@@ -12,6 +12,7 @@ import json
 import math
 
 import config
+from retrieval.cross_style import tokenize_query
 from retrieval.tokenizer import tokenize
 
 
@@ -31,13 +32,16 @@ class VectorSearch:
         n = len(self.chunks) or 1
         self.idf = {t: math.log((1 + n) / (1 + d)) + 1.0 for t, d in df.items()}
 
-    def _text_vec(self, text: str) -> dict:
+    def _tokens_vec(self, tokens) -> dict:
+        """按词元列表构造 TF-IDF 向量（语料侧与查询侧共用）。"""
         tf = {}
-        for t in tokenize(text):
+        for t in tokens:
             tf[t] = tf.get(t, 0) + 1
-    # TF-IDF 加权
-        vec = {t: c * self.idf.get(t, 1.0) for t, c in tf.items()}
-        return vec
+        # TF-IDF 加权
+        return {t: c * self.idf.get(t, 1.0) for t, c in tf.items()}
+
+    def _text_vec(self, text: str) -> dict:
+        return self._tokens_vec(tokenize(text))
 
     @staticmethod
     def _cosine(a: dict, b: dict) -> float:
@@ -61,7 +65,7 @@ class VectorSearch:
         """返回向量 Top-N 候选列表（余弦相似度）。"""
         if not self.chunks:
             return []
-        q_vec = self._text_vec(query)
+        q_vec = self._tokens_vec(tokenize_query(query))
         sims = [(self._cosine(q_vec, v), i) for i, v in enumerate(self.doc_vecs)]
         sims.sort(key=lambda x: x[0], reverse=True)
 

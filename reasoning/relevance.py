@@ -10,6 +10,7 @@
 不应视为有效证据。这样把"该不该作答"从相对分数判断改成绝对命中判断。
 """
 
+from retrieval.cross_style import tokenize_query
 from retrieval.tokenizer import tokenize
 
 W_BIGRAM = 4.0
@@ -23,7 +24,7 @@ def _weight(tok: str) -> float:
 
 def relevance_detail(query: str, text: str, title: str = ""):
     """返回 (加权覆盖率, bigram 命中数, query 中 bigram 总数)。"""
-    q_tokens = list(set(tokenize(query)))
+    q_tokens = list(set(tokenize_query(query)))
     if not q_tokens:
         return 0.0, 0, 0
 

@@ -8,8 +8,14 @@
 低资源文言下，多跳题的第二篇证据字面重合天然很低（0.03~0.06），一旦按分数
 下限删除，证据链就断了，召回反而低于不做校准的基线。因此这里只打 rejected
 标记，把"拒答"交给生成层执行：
-- 全部候选都没有实义双字命中 → 判为语料未覆盖，rejected=True；
-- 有实义命中 → 正常作答，即使部分证据分数很低也保留（由 FINAL_TOP_K 截断）。
+- 全部候选既没有实义双字命中、加权相关度也低于 SUFF_REL_MIN → 判为语料未覆盖；
+- 有实义命中（或相关度达到下限）→ 正常作答，即使部分证据分数很低也保留。
+
+为什么不能只看双字命中：白话提问里的概念词（自省、抱负、担当、道义）在文言
+原文中不出现，即使经跨语体映射补入文言对应词（省、志、任、义），命中的也是
+单字，双字命中恒为 0。若仍只按双字判定，明明相关的篇章会被误判成"语料未覆盖"。
+因此下限用"加权相关度"做兜底：单字命中虽噪声大，但在多个实义字同时命中时，
+加权覆盖率达到 0.05 已明显高于无关问题的水平（实测无关题最高 0.029）。
 """
 
 import config
@@ -52,7 +58,9 @@ class FeatureCalibrator:
         scored.sort(key=lambda x: x[0], reverse=True)
 
         if config.SUFFICIENCY_GATE and any(q > 0 for _, q, _ in scored):
-            if max(c["bigram_hits"] for _, _, c in scored) == 0:
+            best_bigram = max(c["bigram_hits"] for _, _, c in scored)
+            best_rel = max(c["relevance"] for _, _, c in scored)
+            if best_bigram == 0 and best_rel < config.SUFF_REL_MIN:
                 self.rejected = True
 
         return [c for _, _, c in scored]

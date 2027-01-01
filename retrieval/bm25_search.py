@@ -12,6 +12,7 @@ import json
 import math
 
 import config
+from retrieval.cross_style import tokenize_query
 from retrieval.tokenizer import tokenize
 
 
@@ -72,7 +73,7 @@ class BM25Search:
 
     def recall(self, query: str, top_n: int = config.BM25_TOP_N):
         """返回 BM25 Top-N 候选列表。"""
-        q_tokens = tokenize(query)
+        q_tokens = tokenize_query(query)
         if not q_tokens or not self.chunks:
             return []
         scored = [(self._score(q_tokens, c), c) for c in self.chunks]

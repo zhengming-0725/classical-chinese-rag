@@ -48,7 +48,8 @@ MCTS_EXPLORATION = 1.414
 RERANK_ENABLE = True
 SCORE_THRESHOLD = 0.2       # 低于该分数的候选文档被过滤
 REL_FLOOR = 0.02            # 加权相关度绝对下限（与归一化无关）
-SUFFICIENCY_GATE = True     # 证据充分性关卡：全部候选零个实义双字命中则整体拒答
+SUFFICIENCY_GATE = True     # 证据充分性关卡：无实义双字命中且相关度低于下限时整体拒答
+SUFF_REL_MIN = 0.05         # 无实义双字命中时，加权相关度仍需达到的绝对下限
 PATH_BONUS = 0.04           # 路径搜索补入的候选排序加成（体现证据链）
 
 # ---------- 向量模型 ----------
