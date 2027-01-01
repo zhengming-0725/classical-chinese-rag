@@ -1,0 +1,142 @@
+[
+  {
+    "qid": "q001",
+    "annotator": "A",
+    "relevance": 5,
+    "adequacy": 5,
+    "correctness": 5
+  },
+  {
+    "qid": "q002",
+    "annotator": "A",
+    "relevance": 5,
+    "adequacy": 5,
+    "correctness": 5
+  },
+  {
+    "qid": "q003",
+    "annotator": "A",
+    "relevance": 5,
+    "adequacy": 5,
+    "correctness": 5
+  },
+  {
+    "qid": "q004",
+    "annotator": "A",
+    "relevance": 5,
+    "adequacy": 5,
+    "correctness": 5
+  },
+  {
+    "qid": "q005",
+    "annotator": "A",
+    "relevance": 5,
+    "adequacy": 5,
+    "correctness": 5
+  },
+  {
+    "qid": "q006",
+    "annotator": "A",
+    "relevance": 5,
+    "adequacy": 5,
+    "correctness": 5
+  },
+  {
+    "qid": "q007",
+    "annotator": "A",
+    "relevance": 5,
+    "adequacy": 5,
+    "correctness": 5
+  },
+  {
+    "qid": "q008",
+    "annotator": "A",
+    "relevance": 5,
+    "adequacy": 5,
+    "correctness": 5
+  },
+  {
+    "qid": "q009",
+    "annotator": "A",
+    "relevance": 5,
+    "adequacy": 5,
+    "correctness": 5
+  },
+  {
+    "qid": "q010",
+    "annotator": "A",
+    "relevance": 5,
+    "adequacy": 5,
+    "correctness": 5
+  },
+  {
+    "qid": "q011",
+    "annotator": "A",
+    "relevance": 5,
+    "adequacy": 5,
+    "correctness": 5
+  },
+  {
+    "qid": "q012",
+    "annotator": "A",
+    "relevance": 5,
+    "adequacy": 5,
+    "correctness": 5
+  },
+  {
+    "qid": "q013",
+    "annotator": "A",
+    "relevance": 5,
+    "adequacy": 5,
+    "correctness": 5
+  },
+  {
+    "qid": "q014",
+    "annotator": "A",
+    "relevance": 3,
+    "adequacy": 3,
+    "correctness": 3
+  },
+  {
+    "qid": "q015",
+    "annotator": "A",
+    "relevance": 5,
+    "adequacy": 5,
+    "correctness": 5
+  },
+  {
+    "qid": "q016",
+    "annotator": "A",
+    "relevance": 5,
+    "adequacy": 5,
+    "correctness": 5
+  },
+  {
+    "qid": "q017",
+    "annotator": "A",
+    "relevance": 5,
+    "adequacy": 5,
+    "correctness": 5
+  },
+  {
+    "qid": "q018",
+    "annotator": "A",
+    "relevance": 5,
+    "adequacy": 5,
+    "correctness": 5
+  },
+  {
+    "qid": "q019",
+    "annotator": "A",
+    "relevance": 5,
+    "adequacy": 5,
+    "correctness": 5
+  },
+  {
+    "qid": "q020",
+    "annotator": "A",
+    "relevance": 5,
+    "adequacy": 5,
+    "correctness": 5
+  }
+]
