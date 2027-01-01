@@ -1,0 +1,1455 @@
+{
+  "nodes": [
+    {
+      "id": "c001",
+      "type": "chunk",
+      "text": "论语·学而"
+    },
+    {
+      "id": "c002",
+      "type": "chunk",
+      "text": "论语·为政"
+    },
+    {
+      "id": "c003",
+      "type": "chunk",
+      "text": "孟子·告子上"
+    },
+    {
+      "id": "c004",
+      "type": "chunk",
+      "text": "左传·曹刿论战"
+    },
+    {
+      "id": "c005",
+      "type": "chunk",
+      "text": "论语·里仁"
+    },
+    {
+      "id": "c006",
+      "type": "chunk",
+      "text": "韩愈·师说"
+    },
+    {
+      "id": "c007",
+      "type": "chunk",
+      "text": "论语·述而"
+    },
+    {
+      "id": "c008",
+      "type": "chunk",
+      "text": "孟子·公孙丑下"
+    },
+    {
+      "id": "c009",
+      "type": "chunk",
+      "text": "战国策·邹忌讽齐王纳谏"
+    },
+    {
+      "id": "c010",
+      "type": "chunk",
+      "text": "荀子·劝学"
+    },
+    {
+      "id": "c011",
+      "type": "chunk",
+      "text": "论语·泰伯"
+    },
+    {
+      "id": "c012",
+      "type": "chunk",
+      "text": "范仲淹·岳阳楼记"
+    },
+    {
+      "id": "topic:论语",
+      "type": "topic",
+      "text": "论语"
+    },
+    {
+      "id": "topic:学而",
+      "type": "topic",
+      "text": "学而"
+    },
+    {
+      "id": "topic:不亦",
+      "type": "topic",
+      "text": "不亦"
+    },
+    {
+      "id": "topic:语学",
+      "type": "topic",
+      "text": "语学"
+    },
+    {
+      "id": "topic:而子",
+      "type": "topic",
+      "text": "而子"
+    },
+    {
+      "id": "topic:子曰",
+      "type": "topic",
+      "text": "子曰"
+    },
+    {
+      "id": "topic:曰学",
+      "type": "topic",
+      "text": "曰学"
+    },
+    {
+      "id": "topic:而时",
+      "type": "topic",
+      "text": "而时"
+    },
+    {
+      "id": "topic:为政",
+      "type": "topic",
+      "text": "为政"
+    },
+    {
+      "id": "topic:而不",
+      "type": "topic",
+      "text": "而不"
+    },
+    {
+      "id": "topic:语为",
+      "type": "topic",
+      "text": "语为"
+    },
+    {
+      "id": "topic:政子",
+      "type": "topic",
+      "text": "政子"
+    },
+    {
+      "id": "topic:孟子",
+      "type": "topic",
+      "text": "孟子"
+    },
+    {
+      "id": "topic:告子上",
+      "type": "topic",
+      "text": "告子上"
+    },
+    {
+      "id": "topic:我所",
+      "type": "topic",
+      "text": "我所"
+    },
+    {
+      "id": "topic:所欲",
+      "type": "topic",
+      "text": "所欲"
+    },
+    {
+      "id": "topic:欲也",
+      "type": "topic",
+      "text": "欲也"
+    },
+    {
+      "id": "topic:亦我",
+      "type": "topic",
+      "text": "亦我"
+    },
+    {
+      "id": "topic:熊掌",
+      "type": "topic",
+      "text": "熊掌"
+    },
+    {
+      "id": "topic:也二",
+      "type": "topic",
+      "text": "也二"
+    },
+    {
+      "id": "topic:二者",
+      "type": "topic",
+      "text": "二者"
+    },
+    {
+      "id": "topic:者不",
+      "type": "topic",
+      "text": "者不"
+    },
+    {
+      "id": "topic:左传",
+      "type": "topic",
+      "text": "左传"
+    },
+    {
+      "id": "topic:曹刿论战",
+      "type": "topic",
+      "text": "曹刿论战"
+    },
+    {
+      "id": "topic:传曹",
+      "type": "topic",
+      "text": "传曹"
+    },
+    {
+      "id": "topic:曹刿",
+      "type": "topic",
+      "text": "曹刿"
+    },
+    {
+      "id": "topic:刿论",
+      "type": "topic",
+      "text": "刿论"
+    },
+    {
+      "id": "topic:论战",
+      "type": "topic",
+      "text": "论战"
+    },
+    {
+      "id": "topic:战肉",
+      "type": "topic",
+      "text": "战肉"
+    },
+    {
+      "id": "topic:肉食",
+      "type": "topic",
+      "text": "肉食"
+    },
+    {
+      "id": "topic:食者",
+      "type": "topic",
+      "text": "食者"
+    },
+    {
+      "id": "topic:里仁",
+      "type": "topic",
+      "text": "里仁"
+    },
+    {
+      "id": "topic:语里",
+      "type": "topic",
+      "text": "语里"
+    },
+    {
+      "id": "topic:仁子",
+      "type": "topic",
+      "text": "仁子"
+    },
+    {
+      "id": "topic:曰朝",
+      "type": "topic",
+      "text": "曰朝"
+    },
+    {
+      "id": "topic:朝闻",
+      "type": "topic",
+      "text": "朝闻"
+    },
+    {
+      "id": "topic:闻道",
+      "type": "topic",
+      "text": "闻道"
+    },
+    {
+      "id": "topic:韩愈",
+      "type": "topic",
+      "text": "韩愈"
+    },
+    {
+      "id": "topic:师说",
+      "type": "topic",
+      "text": "师说"
+    },
+    {
+      "id": "topic:惑也",
+      "type": "topic",
+      "text": "惑也"
+    },
+    {
+      "id": "topic:愈师",
+      "type": "topic",
+      "text": "愈师"
+    },
+    {
+      "id": "topic:说师",
+      "type": "topic",
+      "text": "说师"
+    },
+    {
+      "id": "topic:师者",
+      "type": "topic",
+      "text": "师者"
+    },
+    {
+      "id": "topic:者所",
+      "type": "topic",
+      "text": "者所"
+    },
+    {
+      "id": "topic:所以",
+      "type": "topic",
+      "text": "所以"
+    },
+    {
+      "id": "topic:述而",
+      "type": "topic",
+      "text": "述而"
+    },
+    {
+      "id": "topic:善者",
+      "type": "topic",
+      "text": "善者"
+    },
+    {
+      "id": "topic:者而",
+      "type": "topic",
+      "text": "者而"
+    },
+    {
+      "id": "topic:语述",
+      "type": "topic",
+      "text": "语述"
+    },
+    {
+      "id": "topic:曰三",
+      "type": "topic",
+      "text": "曰三"
+    },
+    {
+      "id": "topic:公孙丑下",
+      "type": "topic",
+      "text": "公孙丑下"
+    },
+    {
+      "id": "topic:不如",
+      "type": "topic",
+      "text": "不如"
+    },
+    {
+      "id": "topic:地利",
+      "type": "topic",
+      "text": "地利"
+    },
+    {
+      "id": "topic:子公",
+      "type": "topic",
+      "text": "子公"
+    },
+    {
+      "id": "topic:公孙",
+      "type": "topic",
+      "text": "公孙"
+    },
+    {
+      "id": "topic:孙丑",
+      "type": "topic",
+      "text": "孙丑"
+    },
+    {
+      "id": "topic:丑下",
+      "type": "topic",
+      "text": "丑下"
+    },
+    {
+      "id": "topic:下天",
+      "type": "topic",
+      "text": "下天"
+    },
+    {
+      "id": "topic:战国策",
+      "type": "topic",
+      "text": "战国策"
+    },
+    {
+      "id": "topic:邹忌讽齐王纳谏",
+      "type": "topic",
+      "text": "邹忌讽齐王纳谏"
+    },
+    {
+      "id": "topic:之美",
+      "type": "topic",
+      "text": "之美"
+    },
+    {
+      "id": "topic:美我",
+      "type": "topic",
+      "text": "美我"
+    },
+    {
+      "id": "topic:我者",
+      "type": "topic",
+      "text": "我者"
+    },
+    {
+      "id": "topic:我也",
+      "type": "topic",
+      "text": "我也"
+    },
+    {
+      "id": "topic:战国",
+      "type": "topic",
+      "text": "战国"
+    },
+    {
+      "id": "topic:国策",
+      "type": "topic",
+      "text": "国策"
+    },
+    {
+      "id": "topic:策邹",
+      "type": "topic",
+      "text": "策邹"
+    },
+    {
+      "id": "topic:邹忌",
+      "type": "topic",
+      "text": "邹忌"
+    },
+    {
+      "id": "topic:荀子",
+      "type": "topic",
+      "text": "荀子"
+    },
+    {
+      "id": "topic:劝学",
+      "type": "topic",
+      "text": "劝学"
+    },
+    {
+      "id": "topic:于蓝",
+      "type": "topic",
+      "text": "于蓝"
+    },
+    {
+      "id": "topic:子劝",
+      "type": "topic",
+      "text": "子劝"
+    },
+    {
+      "id": "topic:学君",
+      "type": "topic",
+      "text": "学君"
+    },
+    {
+      "id": "topic:君子",
+      "type": "topic",
+      "text": "君子"
+    },
+    {
+      "id": "topic:子博",
+      "type": "topic",
+      "text": "子博"
+    },
+    {
+      "id": "topic:博学",
+      "type": "topic",
+      "text": "博学"
+    },
+    {
+      "id": "topic:泰伯",
+      "type": "topic",
+      "text": "泰伯"
+    },
+    {
+      "id": "topic:语泰",
+      "type": "topic",
+      "text": "语泰"
+    },
+    {
+      "id": "topic:伯士",
+      "type": "topic",
+      "text": "伯士"
+    },
+    {
+      "id": "topic:士不",
+      "type": "topic",
+      "text": "士不"
+    },
+    {
+      "id": "topic:不可",
+      "type": "topic",
+      "text": "不可"
+    },
+    {
+      "id": "topic:可以",
+      "type": "topic",
+      "text": "可以"
+    },
+    {
+      "id": "topic:以不",
+      "type": "topic",
+      "text": "以不"
+    },
+    {
+      "id": "topic:范仲淹",
+      "type": "topic",
+      "text": "范仲淹"
+    },
+    {
+      "id": "topic:岳阳楼记",
+      "type": "topic",
+      "text": "岳阳楼记"
+    },
+    {
+      "id": "topic:天下",
+      "type": "topic",
+      "text": "天下"
+    },
+    {
+      "id": "topic:下之",
+      "type": "topic",
+      "text": "下之"
+    },
+    {
+      "id": "topic:范仲",
+      "type": "topic",
+      "text": "范仲"
+    },
+    {
+      "id": "topic:仲淹",
+      "type": "topic",
+      "text": "仲淹"
+    },
+    {
+      "id": "topic:淹岳",
+      "type": "topic",
+      "text": "淹岳"
+    },
+    {
+      "id": "topic:岳阳",
+      "type": "topic",
+      "text": "岳阳"
+    },
+    {
+      "id": "topic:阳楼",
+      "type": "topic",
+      "text": "阳楼"
+    },
+    {
+      "id": "topic:楼记",
+      "type": "topic",
+      "text": "楼记"
+    }
+  ],
+  "edges": [
+    {
+      "source": "topic:论语",
+      "target": "c001",
+      "relation": "appears_in"
+    },
+    {
+      "source": "topic:论语",
+      "target": "c001",
+      "relation": "appears_in"
+    },
+    {
+      "source": "topic:论语",
+      "target": "c002",
+      "relation": "appears_in"
+    },
+    {
+      "source": "topic:论语",
+      "target": "c002",
+      "relation": "appears_in"
+    },
+    {
+      "source": "topic:论语",
+      "target": "c005",
+      "relation": "appears_in"
+    },
+    {
+      "source": "topic:论语",
+      "target": "c005",
+      "relation": "appears_in"
+    },
+    {
+      "source": "topic:论语",
+      "target": "c007",
+      "relation": "appears_in"
+    },
+    {
+      "source": "topic:论语",
+      "target": "c007",
+      "relation": "appears_in"
+    },
+    {
+      "source": "topic:论语",
+      "target": "c011",
+      "relation": "appears_in"
+    },
+    {
+      "source": "topic:论语",
+      "target": "c011",
+      "relation": "appears_in"
+    },
+    {
+      "source": "topic:学而",
+      "target": "c001",
+      "relation": "appears_in"
+    },
+    {
+      "source": "topic:学而",
+      "target": "c001",
+      "relation": "appears_in"
+    },
+    {
+      "source": "topic:学而",
+      "target": "c002",
+      "relation": "appears_in"
+    },
+    {
+      "source": "topic:不亦",
+      "target": "c001",
+      "relation": "appears_in"
+    },
+    {
+      "source": "topic:语学",
+      "target": "c001",
+      "relation": "appears_in"
+    },
+    {
+      "source": "topic:而子",
+      "target": "c001",
+      "relation": "appears_in"
+    },
+    {
+      "source": "topic:而子",
+      "target": "c007",
+      "relation": "appears_in"
+    },
+    {
+      "source": "topic:子曰",
+      "target": "c001",
+      "relation": "appears_in"
+    },
+    {
+      "source": "topic:子曰",
+      "target": "c002",
+      "relation": "appears_in"
+    },
+    {
+      "source": "topic:子曰",
+      "target": "c005",
+      "relation": "appears_in"
+    },
+    {
+      "source": "topic:子曰",
+      "target": "c007",
+      "relation": "appears_in"
+    },
+    {
+      "source": "topic:曰学",
+      "target": "c001",
+      "relation": "appears_in"
+    },
+    {
+      "source": "topic:曰学",
+      "target": "c002",
+      "relation": "appears_in"
+    },
+    {
+      "source": "topic:而时",
+      "target": "c001",
+      "relation": "appears_in"
+    },
+    {
+      "source": "topic:为政",
+      "target": "c002",
+      "relation": "appears_in"
+    },
+    {
+      "source": "topic:为政",
+      "target": "c002",
+      "relation": "appears_in"
+    },
+    {
+      "source": "topic:而不",
+      "target": "c002",
+      "relation": "appears_in"
+    },
+    {
+      "source": "topic:语为",
+      "target": "c002",
+      "relation": "appears_in"
+    },
+    {
+      "source": "topic:政子",
+      "target": "c002",
+      "relation": "appears_in"
+    },
+    {
+      "source": "topic:孟子",
+      "target": "c003",
+      "relation": "appears_in"
+    },
+    {
+      "source": "topic:孟子",
+      "target": "c008",
+      "relation": "appears_in"
+    },
+    {
+      "source": "topic:孟子",
+      "target": "c008",
+      "relation": "appears_in"
+    },
+    {
+      "source": "topic:告子上",
+      "target": "c003",
+      "relation": "appears_in"
+    },
+    {
+      "source": "topic:我所",
+      "target": "c003",
+      "relation": "appears_in"
+    },
+    {
+      "source": "topic:所欲",
+      "target": "c003",
+      "relation": "appears_in"
+    },
+    {
+      "source": "topic:欲也",
+      "target": "c003",
+      "relation": "appears_in"
+    },
+    {
+      "source": "topic:亦我",
+      "target": "c003",
+      "relation": "appears_in"
+    },
+    {
+      "source": "topic:熊掌",
+      "target": "c003",
+      "relation": "appears_in"
+    },
+    {
+      "source": "topic:也二",
+      "target": "c003",
+      "relation": "appears_in"
+    },
+    {
+      "source": "topic:二者",
+      "target": "c003",
+      "relation": "appears_in"
+    },
+    {
+      "source": "topic:者不",
+      "target": "c003",
+      "relation": "appears_in"
+    },
+    {
+      "source": "topic:左传",
+      "target": "c004",
+      "relation": "appears_in"
+    },
+    {
+      "source": "topic:左传",
+      "target": "c004",
+      "relation": "appears_in"
+    },
+    {
+      "source": "topic:曹刿论战",
+      "target": "c004",
+      "relation": "appears_in"
+    },
+    {
+      "source": "topic:传曹",
+      "target": "c004",
+      "relation": "appears_in"
+    },
+    {
+      "source": "topic:曹刿",
+      "target": "c004",
+      "relation": "appears_in"
+    },
+    {
+      "source": "topic:刿论",
+      "target": "c004",
+      "relation": "appears_in"
+    },
+    {
+      "source": "topic:论战",
+      "target": "c004",
+      "relation": "appears_in"
+    },
+    {
+      "source": "topic:战肉",
+      "target": "c004",
+      "relation": "appears_in"
+    },
+    {
+      "source": "topic:肉食",
+      "target": "c004",
+      "relation": "appears_in"
+    },
+    {
+      "source": "topic:食者",
+      "target": "c004",
+      "relation": "appears_in"
+    },
+    {
+      "source": "topic:里仁",
+      "target": "c005",
+      "relation": "appears_in"
+    },
+    {
+      "source": "topic:里仁",
+      "target": "c005",
+      "relation": "appears_in"
+    },
+    {
+      "source": "topic:语里",
+      "target": "c005",
+      "relation": "appears_in"
+    },
+    {
+      "source": "topic:仁子",
+      "target": "c005",
+      "relation": "appears_in"
+    },
+    {
+      "source": "topic:曰朝",
+      "target": "c005",
+      "relation": "appears_in"
+    },
+    {
+      "source": "topic:朝闻",
+      "target": "c005",
+      "relation": "appears_in"
+    },
+    {
+      "source": "topic:闻道",
+      "target": "c005",
+      "relation": "appears_in"
+    },
+    {
+      "source": "topic:韩愈",
+      "target": "c006",
+      "relation": "appears_in"
+    },
+    {
+      "source": "topic:韩愈",
+      "target": "c006",
+      "relation": "appears_in"
+    },
+    {
+      "source": "topic:师说",
+      "target": "c006",
+      "relation": "appears_in"
+    },
+    {
+      "source": "topic:师说",
+      "target": "c006",
+      "relation": "appears_in"
+    },
+    {
+      "source": "topic:惑也",
+      "target": "c006",
+      "relation": "appears_in"
+    },
+    {
+      "source": "topic:愈师",
+      "target": "c006",
+      "relation": "appears_in"
+    },
+    {
+      "source": "topic:说师",
+      "target": "c006",
+      "relation": "appears_in"
+    },
+    {
+      "source": "topic:师者",
+      "target": "c006",
+      "relation": "appears_in"
+    },
+    {
+      "source": "topic:者所",
+      "target": "c006",
+      "relation": "appears_in"
+    },
+    {
+      "source": "topic:所以",
+      "target": "c006",
+      "relation": "appears_in"
+    },
+    {
+      "source": "topic:述而",
+      "target": "c007",
+      "relation": "appears_in"
+    },
+    {
+      "source": "topic:述而",
+      "target": "c007",
+      "relation": "appears_in"
+    },
+    {
+      "source": "topic:善者",
+      "target": "c007",
+      "relation": "appears_in"
+    },
+    {
+      "source": "topic:者而",
+      "target": "c007",
+      "relation": "appears_in"
+    },
+    {
+      "source": "topic:语述",
+      "target": "c007",
+      "relation": "appears_in"
+    },
+    {
+      "source": "topic:曰三",
+      "target": "c007",
+      "relation": "appears_in"
+    },
+    {
+      "source": "topic:公孙丑下",
+      "target": "c008",
+      "relation": "appears_in"
+    },
+    {
+      "source": "topic:不如",
+      "target": "c008",
+      "relation": "appears_in"
+    },
+    {
+      "source": "topic:地利",
+      "target": "c008",
+      "relation": "appears_in"
+    },
+    {
+      "source": "topic:子公",
+      "target": "c008",
+      "relation": "appears_in"
+    },
+    {
+      "source": "topic:公孙",
+      "target": "c008",
+      "relation": "appears_in"
+    },
+    {
+      "source": "topic:孙丑",
+      "target": "c008",
+      "relation": "appears_in"
+    },
+    {
+      "source": "topic:丑下",
+      "target": "c008",
+      "relation": "appears_in"
+    },
+    {
+      "source": "topic:下天",
+      "target": "c008",
+      "relation": "appears_in"
+    },
+    {
+      "source": "topic:战国策",
+      "target": "c009",
+      "relation": "appears_in"
+    },
+    {
+      "source": "topic:邹忌讽齐王纳谏",
+      "target": "c009",
+      "relation": "appears_in"
+    },
+    {
+      "source": "topic:之美",
+      "target": "c009",
+      "relation": "appears_in"
+    },
+    {
+      "source": "topic:美我",
+      "target": "c009",
+      "relation": "appears_in"
+    },
+    {
+      "source": "topic:我者",
+      "target": "c009",
+      "relation": "appears_in"
+    },
+    {
+      "source": "topic:我也",
+      "target": "c009",
+      "relation": "appears_in"
+    },
+    {
+      "source": "topic:战国",
+      "target": "c009",
+      "relation": "appears_in"
+    },
+    {
+      "source": "topic:国策",
+      "target": "c009",
+      "relation": "appears_in"
+    },
+    {
+      "source": "topic:策邹",
+      "target": "c009",
+      "relation": "appears_in"
+    },
+    {
+      "source": "topic:邹忌",
+      "target": "c009",
+      "relation": "appears_in"
+    },
+    {
+      "source": "topic:荀子",
+      "target": "c010",
+      "relation": "appears_in"
+    },
+    {
+      "source": "topic:荀子",
+      "target": "c010",
+      "relation": "appears_in"
+    },
+    {
+      "source": "topic:劝学",
+      "target": "c010",
+      "relation": "appears_in"
+    },
+    {
+      "source": "topic:劝学",
+      "target": "c010",
+      "relation": "appears_in"
+    },
+    {
+      "source": "topic:于蓝",
+      "target": "c010",
+      "relation": "appears_in"
+    },
+    {
+      "source": "topic:子劝",
+      "target": "c010",
+      "relation": "appears_in"
+    },
+    {
+      "source": "topic:学君",
+      "target": "c010",
+      "relation": "appears_in"
+    },
+    {
+      "source": "topic:君子",
+      "target": "c010",
+      "relation": "appears_in"
+    },
+    {
+      "source": "topic:子博",
+      "target": "c010",
+      "relation": "appears_in"
+    },
+    {
+      "source": "topic:博学",
+      "target": "c010",
+      "relation": "appears_in"
+    },
+    {
+      "source": "topic:泰伯",
+      "target": "c011",
+      "relation": "appears_in"
+    },
+    {
+      "source": "topic:泰伯",
+      "target": "c011",
+      "relation": "appears_in"
+    },
+    {
+      "source": "topic:语泰",
+      "target": "c011",
+      "relation": "appears_in"
+    },
+    {
+      "source": "topic:伯士",
+      "target": "c011",
+      "relation": "appears_in"
+    },
+    {
+      "source": "topic:士不",
+      "target": "c011",
+      "relation": "appears_in"
+    },
+    {
+      "source": "topic:不可",
+      "target": "c011",
+      "relation": "appears_in"
+    },
+    {
+      "source": "topic:可以",
+      "target": "c011",
+      "relation": "appears_in"
+    },
+    {
+      "source": "topic:以不",
+      "target": "c011",
+      "relation": "appears_in"
+    },
+    {
+      "source": "topic:范仲淹",
+      "target": "c012",
+      "relation": "appears_in"
+    },
+    {
+      "source": "topic:岳阳楼记",
+      "target": "c012",
+      "relation": "appears_in"
+    },
+    {
+      "source": "topic:天下",
+      "target": "c012",
+      "relation": "appears_in"
+    },
+    {
+      "source": "topic:下之",
+      "target": "c012",
+      "relation": "appears_in"
+    },
+    {
+      "source": "topic:范仲",
+      "target": "c012",
+      "relation": "appears_in"
+    },
+    {
+      "source": "topic:仲淹",
+      "target": "c012",
+      "relation": "appears_in"
+    },
+    {
+      "source": "topic:淹岳",
+      "target": "c012",
+      "relation": "appears_in"
+    },
+    {
+      "source": "topic:岳阳",
+      "target": "c012",
+      "relation": "appears_in"
+    },
+    {
+      "source": "topic:阳楼",
+      "target": "c012",
+      "relation": "appears_in"
+    },
+    {
+      "source": "topic:楼记",
+      "target": "c012",
+      "relation": "appears_in"
+    },
+    {
+      "source": "c001",
+      "target": "c002",
+      "relation": "related",
+      "weight": 0.3404
+    },
+    {
+      "source": "c002",
+      "target": "c001",
+      "relation": "related",
+      "weight": 0.3404
+    },
+    {
+      "source": "c001",
+      "target": "c005",
+      "relation": "related",
+      "weight": 0.2222
+    },
+    {
+      "source": "c005",
+      "target": "c001",
+      "relation": "related",
+      "weight": 0.2222
+    },
+    {
+      "source": "c001",
+      "target": "c006",
+      "relation": "related",
+      "weight": 0.0632
+    },
+    {
+      "source": "c006",
+      "target": "c001",
+      "relation": "related",
+      "weight": 0.0632
+    },
+    {
+      "source": "c001",
+      "target": "c007",
+      "relation": "related",
+      "weight": 0.1831
+    },
+    {
+      "source": "c007",
+      "target": "c001",
+      "relation": "related",
+      "weight": 0.1831
+    },
+    {
+      "source": "c001",
+      "target": "c008",
+      "relation": "related",
+      "weight": 0.0769
+    },
+    {
+      "source": "c008",
+      "target": "c001",
+      "relation": "related",
+      "weight": 0.0769
+    },
+    {
+      "source": "c001",
+      "target": "c010",
+      "relation": "related",
+      "weight": 0.0976
+    },
+    {
+      "source": "c010",
+      "target": "c001",
+      "relation": "related",
+      "weight": 0.0976
+    },
+    {
+      "source": "c001",
+      "target": "c011",
+      "relation": "related",
+      "weight": 0.1364
+    },
+    {
+      "source": "c011",
+      "target": "c001",
+      "relation": "related",
+      "weight": 0.1364
+    },
+    {
+      "source": "c002",
+      "target": "c003",
+      "relation": "related",
+      "weight": 0.0426
+    },
+    {
+      "source": "c003",
+      "target": "c002",
+      "relation": "related",
+      "weight": 0.0426
+    },
+    {
+      "source": "c002",
+      "target": "c004",
+      "relation": "related",
+      "weight": 0.0426
+    },
+    {
+      "source": "c004",
+      "target": "c002",
+      "relation": "related",
+      "weight": 0.0426
+    },
+    {
+      "source": "c002",
+      "target": "c005",
+      "relation": "related",
+      "weight": 0.2222
+    },
+    {
+      "source": "c005",
+      "target": "c002",
+      "relation": "related",
+      "weight": 0.2222
+    },
+    {
+      "source": "c002",
+      "target": "c006",
+      "relation": "related",
+      "weight": 0.0638
+    },
+    {
+      "source": "c006",
+      "target": "c002",
+      "relation": "related",
+      "weight": 0.0638
+    },
+    {
+      "source": "c002",
+      "target": "c007",
+      "relation": "related",
+      "weight": 0.1915
+    },
+    {
+      "source": "c007",
+      "target": "c002",
+      "relation": "related",
+      "weight": 0.1915
+    },
+    {
+      "source": "c002",
+      "target": "c008",
+      "relation": "related",
+      "weight": 0.0426
+    },
+    {
+      "source": "c008",
+      "target": "c002",
+      "relation": "related",
+      "weight": 0.0426
+    },
+    {
+      "source": "c002",
+      "target": "c010",
+      "relation": "related",
+      "weight": 0.0851
+    },
+    {
+      "source": "c010",
+      "target": "c002",
+      "relation": "related",
+      "weight": 0.0851
+    },
+    {
+      "source": "c002",
+      "target": "c011",
+      "relation": "related",
+      "weight": 0.1136
+    },
+    {
+      "source": "c011",
+      "target": "c002",
+      "relation": "related",
+      "weight": 0.1136
+    },
+    {
+      "source": "c003",
+      "target": "c005",
+      "relation": "related",
+      "weight": 0.0556
+    },
+    {
+      "source": "c005",
+      "target": "c003",
+      "relation": "related",
+      "weight": 0.0556
+    },
+    {
+      "source": "c003",
+      "target": "c007",
+      "relation": "related",
+      "weight": 0.0423
+    },
+    {
+      "source": "c007",
+      "target": "c003",
+      "relation": "related",
+      "weight": 0.0423
+    },
+    {
+      "source": "c003",
+      "target": "c008",
+      "relation": "related",
+      "weight": 0.0962
+    },
+    {
+      "source": "c008",
+      "target": "c003",
+      "relation": "related",
+      "weight": 0.0962
+    },
+    {
+      "source": "c003",
+      "target": "c011",
+      "relation": "related",
+      "weight": 0.0909
+    },
+    {
+      "source": "c011",
+      "target": "c003",
+      "relation": "related",
+      "weight": 0.0909
+    },
+    {
+      "source": "c004",
+      "target": "c007",
+      "relation": "related",
+      "weight": 0.0563
+    },
+    {
+      "source": "c007",
+      "target": "c004",
+      "relation": "related",
+      "weight": 0.0563
+    },
+    {
+      "source": "c004",
+      "target": "c011",
+      "relation": "related",
+      "weight": 0.0682
+    },
+    {
+      "source": "c011",
+      "target": "c004",
+      "relation": "related",
+      "weight": 0.0682
+    },
+    {
+      "source": "c005",
+      "target": "c007",
+      "relation": "related",
+      "weight": 0.2222
+    },
+    {
+      "source": "c007",
+      "target": "c005",
+      "relation": "related",
+      "weight": 0.2222
+    },
+    {
+      "source": "c005",
+      "target": "c011",
+      "relation": "related",
+      "weight": 0.1667
+    },
+    {
+      "source": "c011",
+      "target": "c005",
+      "relation": "related",
+      "weight": 0.1667
+    },
+    {
+      "source": "c006",
+      "target": "c007",
+      "relation": "related",
+      "weight": 0.0423
+    },
+    {
+      "source": "c007",
+      "target": "c006",
+      "relation": "related",
+      "weight": 0.0423
+    },
+    {
+      "source": "c006",
+      "target": "c011",
+      "relation": "related",
+      "weight": 0.0455
+    },
+    {
+      "source": "c011",
+      "target": "c006",
+      "relation": "related",
+      "weight": 0.0455
+    },
+    {
+      "source": "c007",
+      "target": "c008",
+      "relation": "related",
+      "weight": 0.0577
+    },
+    {
+      "source": "c008",
+      "target": "c007",
+      "relation": "related",
+      "weight": 0.0577
+    },
+    {
+      "source": "c007",
+      "target": "c011",
+      "relation": "related",
+      "weight": 0.1136
+    },
+    {
+      "source": "c011",
+      "target": "c007",
+      "relation": "related",
+      "weight": 0.1136
+    }
+  ]
+}

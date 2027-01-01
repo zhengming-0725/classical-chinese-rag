@@ -1,0 +1,16 @@
+{
+  "docs": [
+    {"doc_id": "d001", "title": "论语·学而", "source": "论语", "category": "先秦儒家"},
+    {"doc_id": "d002", "title": "论语·为政", "source": "论语", "category": "先秦儒家"},
+    {"doc_id": "d003", "title": "孟子·告子上", "source": "孟子", "category": "先秦儒家"},
+    {"doc_id": "d004", "title": "左传·曹刿论战", "source": "左传", "category": "史书"},
+    {"doc_id": "d005", "title": "论语·里仁", "source": "论语", "category": "先秦儒家"},
+    {"doc_id": "d006", "title": "韩愈·师说", "source": "古文观止", "category": "唐宋散文"},
+    {"doc_id": "d007", "title": "论语·述而", "source": "论语", "category": "先秦儒家"},
+    {"doc_id": "d008", "title": "孟子·公孙丑下", "source": "孟子", "category": "先秦儒家"},
+    {"doc_id": "d009", "title": "战国策·邹忌讽齐王纳谏", "source": "战国策", "category": "史书"},
+    {"doc_id": "d010", "title": "荀子·劝学", "source": "荀子", "category": "先秦儒家"},
+    {"doc_id": "d011", "title": "论语·泰伯", "source": "论语", "category": "先秦儒家"},
+    {"doc_id": "d012", "title": "范仲淹·岳阳楼记", "source": "古文观止", "category": "唐宋散文"}
+  ]
+}

@@ -1,0 +1,162 @@
+[
+  {
+    "qid": "q001",
+    "query": "学而时习之 有朋自远方来 出自哪篇",
+    "relevant_doc_ids": ["d001"],
+    "answer": "出自《论语·学而》。",
+    "type": "single_hop",
+    "note": "单跳：直接命中单篇出处。"
+  },
+  {
+    "qid": "q002",
+    "query": "学而不思则罔 思而不学则殆 讲的什么",
+    "relevant_doc_ids": ["d002"],
+    "answer": "出自《论语·为政》，言学习与思考须相辅。",
+    "type": "single_hop",
+    "note": "单跳：概念释义对应单篇。"
+  },
+  {
+    "qid": "q003",
+    "query": "鱼与熊掌不可得兼 舍生取义 出自何处",
+    "relevant_doc_ids": ["d003"],
+    "answer": "出自《孟子·告子上》。",
+    "type": "single_hop",
+    "note": "单跳：典故出处。"
+  },
+  {
+    "qid": "q004",
+    "query": "肉食者鄙 未能远谋 一鼓作气 出自哪篇",
+    "relevant_doc_ids": ["d004"],
+    "answer": "出自《左传·曹刿论战》。",
+    "type": "single_hop",
+    "note": "单跳：同篇多关键词命中。"
+  },
+  {
+    "qid": "q005",
+    "query": "朝闻道 夕死可矣 含义与出处",
+    "relevant_doc_ids": ["d005"],
+    "answer": "出自《论语·里仁》，言闻道之可贵。",
+    "type": "single_hop",
+    "note": "单跳。"
+  },
+  {
+    "qid": "q006",
+    "query": "师者 传道受业解惑 人非生而知之 出自哪篇",
+    "relevant_doc_ids": ["d006"],
+    "answer": "出自韩愈《师说》。",
+    "type": "single_hop",
+    "note": "单跳。"
+  },
+  {
+    "qid": "q007",
+    "query": "三人行 必有我师 择善而从 出自何处",
+    "relevant_doc_ids": ["d007"],
+    "answer": "出自《论语·述而》。",
+    "type": "single_hop",
+    "note": "单跳。"
+  },
+  {
+    "qid": "q008",
+    "query": "天时不如地利 地利不如人和 出自哪篇",
+    "relevant_doc_ids": ["d008"],
+    "answer": "出自《孟子·公孙丑下》。",
+    "type": "single_hop",
+    "note": "单跳。"
+  },
+  {
+    "qid": "q009",
+    "query": "吾妻美我 私我 妾美我 畏我 客美我 有求于我",
+    "relevant_doc_ids": ["d009"],
+    "answer": "出自《战国策·邹忌讽齐王纳谏》。",
+    "type": "single_hop",
+    "note": "单跳。"
+  },
+  {
+    "qid": "q010",
+    "query": "博学日参省 青取之于蓝 出自哪篇",
+    "relevant_doc_ids": ["d010"],
+    "answer": "出自《荀子·劝学》。",
+    "type": "single_hop",
+    "note": "单跳。"
+  },
+  {
+    "qid": "q011",
+    "query": "讨论从师 向他人学习的篇目有哪些",
+    "relevant_doc_ids": ["d006", "d007"],
+    "answer": "《师说》论从师解惑，《论语·述而》论择善而从，皆言向他人学习。",
+    "type": "multi_hop",
+    "note": "多跳：需关联论从师与论师法两篇。"
+  },
+  {
+    "qid": "q012",
+    "query": "讲学习与思考 自省修身的篇目",
+    "relevant_doc_ids": ["d002", "d010"],
+    "answer": "《论语·为政》论学思相辅，《荀子·劝学》论博学参省。",
+    "type": "multi_hop",
+    "note": "多跳：跨学思关系与修身两篇。"
+  },
+  {
+    "qid": "q013",
+    "query": "关于取舍道义 生与义的篇章",
+    "relevant_doc_ids": ["d003", "d005"],
+    "answer": "《孟子·告子上》言舍生取义，《论语·里仁》言闻道可贵，皆涉道义取舍。",
+    "type": "multi_hop",
+    "note": "多跳：跨舍生取义与闻道两篇。"
+  },
+  {
+    "qid": "q014",
+    "query": "谈及个人抱负与责任担当的篇目",
+    "relevant_doc_ids": ["d011", "d012"],
+    "answer": "《论语·泰伯》言任重道远，《岳阳楼记》言先忧后乐。",
+    "type": "multi_hop",
+    "note": "多跳：跨弘毅担当与忧乐天下两篇。"
+  },
+  {
+    "qid": "q015",
+    "query": "论战争中时机 地利与人心条件的篇目",
+    "relevant_doc_ids": ["d004", "d008"],
+    "answer": "《曹刿论战》论士气与断案，《公孙丑下》论天时地利人和。",
+    "type": "multi_hop",
+    "note": "多跳：跨作战条件两篇。"
+  },
+  {
+    "qid": "q016",
+    "query": "孔子关于交友与君子修养的论述",
+    "relevant_doc_ids": ["d001", "d007"],
+    "answer": "《论语·学而》言有朋远来、人不知不愠，《述而》言择善而从。",
+    "type": "multi_hop",
+    "note": "多跳：跨交友与修身两篇。"
+  },
+  {
+    "qid": "q017",
+    "query": "水稻插秧的时节与栽培方法是什么",
+    "relevant_doc_ids": [],
+    "answer": "语料中无相关内容，应判定为证据不足，不作作答。",
+    "type": "low_relevant",
+    "note": "低相关：农事主题，语料未覆盖；检验系统不误召、不硬答。"
+  },
+  {
+    "qid": "q018",
+    "query": "七言绝句的平仄格律应当如何安排",
+    "relevant_doc_ids": [],
+    "answer": "语料中无相关内容，应判定为证据不足。",
+    "type": "low_relevant",
+    "note": "低相关：诗律主题，语料未覆盖。"
+  },
+  {
+    "qid": "q019",
+    "query": "如何用 SQL 统计数据库中各表的行数",
+    "relevant_doc_ids": [],
+    "answer": "语料中无相关内容，应判定为证据不足。",
+    "type": "low_relevant",
+    "note": "低相关：现代信息技术主题，与文言语料无关。"
+  },
+  {
+    "qid": "q020",
+    "query": "钢琴五线谱高音谱号应当如何识读",
+    "relevant_doc_ids": [],
+    "answer": "语料中无相关内容，应判定为证据不足。",
+    "type": "low_relevant",
+    "note": "低相关：音乐主题，与文言语料无关。"
+  }
+]

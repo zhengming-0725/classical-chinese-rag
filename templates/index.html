@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>低资源古代汉语检索增强推理系统</title>
+    <style>
+        :root { --ink:#1a1a1a; --sub:#6b7280; --line:#e5e7eb; --bg:#f7f8fa; --accent:#2f5d50; }
+        * { box-sizing: border-box; }
+        body { font-family: "Microsoft YaHei", "PingFang SC", sans-serif; color: var(--ink);
+               max-width: 860px; margin: 0 auto; padding: 36px 20px 60px; line-height: 1.7; }
+        h1 { font-size: 24px; margin: 0 0 6px; letter-spacing: .5px; }
+        .sub { color: var(--sub); font-size: 13px; margin-bottom: 22px; }
+        textarea { width: 100%; height: 76px; padding: 12px; font-size: 15px; line-height: 1.6;
+                   border: 1px solid var(--line); border-radius: 8px; font-family: inherit; resize: vertical; }
+        textarea:focus { outline: none; border-color: var(--accent); }
+        .row { display: flex; gap: 10px; align-items: center; margin-top: 10px; flex-wrap: wrap; }
+        button { padding: 9px 22px; font-size: 15px; border: none; border-radius: 8px;
+                 background: var(--accent); color: #fff; cursor: pointer; }
+        button:hover { opacity: .88; }
+        .chip { font-size: 12.5px; color: var(--sub); background: var(--bg); border: 1px solid var(--line);
+                border-radius: 14px; padding: 3px 11px; cursor: pointer; }
+        .chip:hover { color: var(--accent); border-color: var(--accent); }
+        h3 { font-size: 15px; margin: 26px 0 8px; color: var(--sub); font-weight: 600;
+             letter-spacing: .3px; }
+        .answer { background: var(--bg); border-left: 3px solid var(--accent); border-radius: 6px;
+                  padding: 14px 16px; white-space: pre-wrap; font-size: 15px; }
+        .answer.reject { border-left-color: #b45309; background: #fdf6ec; color: #7c4a03; }
+        .evidence { border: 1px solid var(--line); border-radius: 8px; padding: 12px 14px; margin: 10px 0;
+                    background: #fff; }
+        .evidence .t { font-weight: 600; font-size: 15px; }
+        .evidence .meta { color: var(--sub); font-size: 12.5px; margin-top: 2px; }
+        .evidence .x { margin-top: 6px; font-size: 14.5px; color: #333; }
+        .path { color: var(--sub); font-size: 14px; }
+        .empty { color: var(--sub); font-size: 14px; }
+        .tag { display: inline-block; font-size: 11.5px; padding: 1px 7px; border-radius: 4px;
+               background: #eef2f0; color: var(--accent); margin-left: 6px; }
+    </style>
+</head>
+<body>
+    <h1>低资源古代汉语（文言文）检索增强推理系统</h1>
+    <div class="sub">混合召回（BM25 + 向量 · RRF 融合） · MCTS 路径搜索 · 特征校准与证据充分性判定</div>
+
+    <textarea id="query" placeholder="请输入问题，如：学而不思则罔 思而不学则殆 出自哪篇"></textarea>
+    <div class="row">
+        <button onclick="ask()">提问</button>
+        <span class="chip" onclick="fill(this)">学而时习之 有朋自远方来 出自哪篇</span>
+        <span class="chip" onclick="fill(this)">讨论从师 向他人学习的篇目有哪些</span>
+        <span class="chip" onclick="fill(this)">水稻插秧的时节与栽培方法</span>
+    </div>
+
+    <h3>回答</h3>
+    <div class="answer" id="answer">—</div>
+
+    <h3>检索证据</h3>
+    <div id="evidence"><div class="empty">—</div></div>
+
+    <h3>推理路径（证据链）</h3>
+    <div class="path" id="path">—</div>
+
+    <script>
+        function fill(el) {
+            document.getElementById("query").value = el.innerText;
+            ask();
+        }
+
+        async function ask() {
+            const query = document.getElementById("query").value.trim();
+            if (!query) return;
+            const answerBox = document.getElementById("answer");
+            answerBox.className = "answer";
+            answerBox.innerText = "检索中…";
+
+            const resp = await fetch("/api/query", {
+                method: "POST",
+                headers: { "Content-Type": "application/json" },
+                body: JSON.stringify({ query: query })
+            });
+            const data = await resp.json();
+
+            answerBox.innerText = (data.answer && data.answer.answer) || data.answer || "—";
+            if (data.rejected) answerBox.classList.add("reject");
+
+            const ev = document.getElementById("evidence");
+            ev.innerHTML = "";
+            const items = data.evidence || [];
+            if (!items.length) {
+                ev.innerHTML = '<div class="empty">未给出证据（证据不足，系统不作答）</div>';
+            }
+            items.forEach((item, i) => {
+                const div = document.createElement("div");
+                div.className = "evidence";
+                const tag = item.source === "mcts" ? '<span class="tag">路径补充</span>' : "";
+                div.innerHTML =
+                    `<div class="t">${i + 1}. ${item.title || item.chunk_id}${tag}</div>` +
+                    `<div class="meta">校准得分 ${item.score ?? "-"} · 相关度 ${item.relevance ?? "-"} · 实义命中 ${item.bigram_hits ?? "-"}</div>` +
+                    `<div class="x">${item.text || ""}</div>`;
+                ev.appendChild(div);
+            });
+
+            const p = (data.path_titles && data.path_titles.length) ? data.path_titles : (data.path || []);
+            document.getElementById("path").innerText = p.length ? p.join("  →  ") : "—";
+        }
+
+        document.getElementById("query").addEventListener("keydown", e => {
+            if (e.key === "Enter" && (e.ctrlKey || e.metaKey)) ask();
+        });
+    </script>
+</body>
+</html>
